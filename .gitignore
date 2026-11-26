@@ -1,0 +1,64 @@
+
+# ==========================================
+# HYDRA - Git Ignore Configuration
+# Python | Data Engineering | MySQL
+# ==========================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE local settings
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
