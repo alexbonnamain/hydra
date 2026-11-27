@@ -1,0 +1,15 @@
+
+[theme]
+base = "dark"
+primaryColor = "#55B8D9"
+backgroundColor = "#102C46"
+secondaryBackgroundColor = "#173B58"
+textColor = "#F2F7FC"
+font = "sans serif"
+baseRadius = "large"
+
+[server]
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
