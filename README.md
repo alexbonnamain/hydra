@@ -738,3 +738,12 @@ O objetivo não é apenas apresentar medições meteorológicas, mas construir u
 **HYDRA — Environmental Intelligence Platform**
 
 *Built with Python. Designed for environmental awareness. Developed with engineering discipline.*
+
+
+---
+
+## Copyright & Usage
+
+**Copyright © 2026 Alexandre Bonnamain. All rights reserved.**
+
+This project is publicly available for portfolio and evaluation purposes. No permission is granted to reproduce, modify, distribute, sublicense, or commercially exploit the original source code without prior written authorization, except as permitted by applicable law or the hosting platform's terms.
